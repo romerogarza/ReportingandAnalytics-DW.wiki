@@ -1,6 +1,6 @@
 # SQL Server Enterprise Jobs
 
-The Enterprise Jobs are structure into two formats, a Daily job and a Monthly Job. When creating a new job for the Enterprise Data Warehouse, See Template to understand the structure for the Stored Procedure. Once the Stored Procedure has been created, it's time to add it as a step within the Daily or Monthly.
+The Enterprise Jobs are structure into two formats, a Daily job and a Monthly Job. When creating a new job for the Enterprise Data Warehouse, See Template to understand the structure for the Stored Procedure. Once the Stored Procedure has been created, it's time to add it as a step within the Daily or Monthly. If a Stored Procedure has not created, follow the steps listed [here](https://github.com/romerogarza/ReportingandAnalytics-DW/wiki/Stored-Procedure-Template).
 
 The Enterprise Data Warehouse lives within the `Librarian` Server. Within the SQL Server Agent, 
 * Right click `ENTERPRISE_DAILY_UPDATE` and select `Properties`
