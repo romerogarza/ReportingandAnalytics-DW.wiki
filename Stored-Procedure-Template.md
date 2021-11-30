@@ -1,6 +1,6 @@
 # Enterprise Stored Procedure Template
 
-When creating a new vendor table follow the naming convention located here. 
+When creating a new vendor table follow the [Enterprise Naming Convention](https://github.com/romerogarza/ReportingandAnalytics-DW/wiki/Enterprise-Naming-Convention). 
 
 After you've created the table within ENTERPRISE database with the appropriate schema naming convention, create a temp table of the vendor table like below.
 ```
