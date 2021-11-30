@@ -8,7 +8,7 @@ The idea is to mirror the data being captured within the vendor database and sto
 
 ### Stored Procedures
 
-Stored Procedures will have three approaches to their names, the vendor, table name and action. Stored Procedures should start with the following `p_` Naming convention is as follows: `p_<vendor>_<table_name>_<action_name>`	Example: `p_cerner_encounter_insert`
+Stored Procedures will have three approaches to their names, the vendor, table name and action. Stored Procedures should start with the following: `<vendor>.<table_name>_<action_name>`	Example: `cerner.encounter_update`
 
 ### Tables
 
