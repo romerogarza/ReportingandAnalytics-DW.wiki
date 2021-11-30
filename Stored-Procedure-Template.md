@@ -203,4 +203,4 @@ BEGIN
 	select * from #organization_update_filtered
 END
 ```
-The final item is to create a step in the `ENTERPRISE_DAILY_UPDATE` job. Follow the steps listed here.
+The final item is to create a step in the `ENTERPRISE_DAILY_UPDATE` job. Follow the steps listed [here](https://github.com/romerogarza/ReportingandAnalytics-DW/wiki/SQL-Server-ENTERPRISE-Jobs#sql-server-enterprise-jobs).
